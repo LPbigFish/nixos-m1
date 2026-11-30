@@ -347,8 +347,9 @@ in
     };
 
     "org/gnome/settings-daemon/plugins/power" = {
-      power-button-action = "hibernate";
+      power-button-action = "interactive";
       sleep-inactive-ac-type = "nothing";
+      sleep-inactive-battery-type = "nothing";
     };
 
     "org/gnome/shell" = {
